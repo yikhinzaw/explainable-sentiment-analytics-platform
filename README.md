@@ -2,9 +2,9 @@
 
 **Research portfolio overview**
 
-This repository presents a high-level overview of the MSc Artificial Intelligence project:
+This repository presents a high-level overview of the Master project:
 
-> **Interpretable Fuzzy Logic-Based Sentiment Analysis with Human-Readable Reasoning for Social Media Text**
+> **Fuzzy Logic-Based Sentiment Analysis with Reasoning for Social Media**
 
 The project investigates how a rule-based Mamdani Fuzzy Inference System (FIS) can classify social-media text while exposing a human-readable trace of the reasoning behind each prediction.
 
