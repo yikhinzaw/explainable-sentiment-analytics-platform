@@ -4,7 +4,7 @@
 
 This repository presents a high-level overview of the Master project:
 
-> **Fuzzy Logic-Based Sentiment Analysis with Reasoning for Social Media**
+> **Fuzzy Logic-Based Sentiment Analysis with Reasoning for Social Media Text**
 
 The project investigates how a rule-based Mamdani Fuzzy Inference System (FIS) can classify social-media text while exposing a human-readable trace of the reasoning behind each prediction.
 
@@ -90,6 +90,6 @@ Before publication, confirm the applicable intellectual-property position with M
 
 ## Contact and academic context
 
-This work was undertaken as an MSc Artificial Intelligence dissertation project at Manchester Metropolitan University.
+This work was undertaken as an Master project at Manchester Metropolitan University.
 
 For academic discussion or questions about the research overview, please use the contact details on the author's GitHub profile.
